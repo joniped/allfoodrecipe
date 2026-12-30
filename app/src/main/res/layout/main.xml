@@ -1,0 +1,48 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:id="@+id/_main">
+	<LinearLayout
+		android:id="@+id/ln_1"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:padding="8dp"
+		android:background="#F5F5F5"
+		android:gravity="center_horizontal|center_vertical"
+		android:orientation="horizontal"
+		android:layout_weight="1">
+		<ImageView
+			android:id="@+id/im_1"
+			android:layout_width="105dp"
+			android:layout_height="105dp"
+			android:src="@drawable/tech"
+			android:scaleType="fitCenter" />
+	</LinearLayout>
+	<LinearLayout
+		android:id="@+id/ln_2"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:padding="8dp"
+		android:background="#F5F5F5"
+		android:gravity="center_horizontal|center_vertical"
+		android:orientation="vertical">
+		<ProgressBar
+			android:id="@+id/pbar_1"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:padding="2dp"
+			android:indeterminate="false"
+			style="?android:progressBarStyle" />
+		<TextView
+			android:id="@+id/tv_1"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="This Action Might Contain Ads"
+			android:textSize="12sp"
+			android:textColor="#111110" />
+	</LinearLayout>
+</LinearLayout>

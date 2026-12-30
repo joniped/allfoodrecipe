@@ -1,0 +1,352 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/background"
+		android:layout_width="250dp"
+		android:layout_height="match_parent"
+		android:background="#FFFFFF"
+		android:orientation="vertical">
+		<LinearLayout
+			android:id="@+id/linear1"
+			android:layout_width="match_parent"
+			android:layout_height="70dp"
+			android:padding="8dp"
+			android:background="#016C4F"
+			android:gravity="center_horizontal|center_vertical"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/im_5"
+				android:layout_width="100dp"
+				android:layout_height="match_parent"
+				android:src="@drawable/tech"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/tv_6"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="All Nigerian Food Recipe App"
+				android:textSize="16sp"
+				android:textColor="#FFFFFF" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/home"
+			android:layout_width="match_parent"
+			android:layout_height="40dp"
+			android:layout_marginTop="3dp"
+			android:padding="8dp"
+			android:background="#FFFFFF"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/imageview17"
+				android:layout_width="25dp"
+				android:layout_height="25dp"
+				android:src="@drawable/padlock_36"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview16"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:padding="2dp"
+				android:text="Home"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/video_tutorial"
+			android:layout_width="match_parent"
+			android:layout_height="40dp"
+			android:layout_marginTop="3dp"
+			android:padding="8dp"
+			android:background="#FFFFFF"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/im_4"
+				android:layout_width="25dp"
+				android:layout_height="25dp"
+				android:src="@drawable/cloud_29"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/tv_4"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:padding="2dp"
+				android:text="Video Tutorials"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/nigeria_local_dishes"
+			android:layout_width="match_parent"
+			android:layout_height="40dp"
+			android:layout_marginTop="3dp"
+			android:padding="8dp"
+			android:background="#FFFFFF"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/imageview14"
+				android:layout_width="25dp"
+				android:layout_height="25dp"
+				android:src="@drawable/food_recipe"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview13"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:padding="2dp"
+				android:text="Nigerian Local Dishes"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/nigeria_soup"
+			android:layout_width="match_parent"
+			android:layout_height="40dp"
+			android:layout_marginTop="3dp"
+			android:padding="8dp"
+			android:background="#FFFFFF"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/imageview11"
+				android:layout_width="25dp"
+				android:layout_height="25dp"
+				android:src="@drawable/default_image"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview10"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:padding="2dp"
+				android:text="Nigerian Soup"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/baking_recipes"
+			android:layout_width="match_parent"
+			android:layout_height="40dp"
+			android:layout_marginTop="3dp"
+			android:padding="8dp"
+			android:background="#FFFFFF"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/im_1"
+				android:layout_width="25dp"
+				android:layout_height="25dp"
+				android:src="@drawable/default_image"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/tv_1"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:padding="2dp"
+				android:text="Baking Recipe"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/juice_recipe"
+			android:layout_width="match_parent"
+			android:layout_height="40dp"
+			android:layout_marginTop="3dp"
+			android:padding="8dp"
+			android:background="#FFFFFF"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/im_2"
+				android:layout_width="25dp"
+				android:layout_height="25dp"
+				android:src="@drawable/default_image"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/tv_2"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:padding="2dp"
+				android:text="Juice Recipe"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/cooking_preparation"
+			android:layout_width="match_parent"
+			android:layout_height="40dp"
+			android:layout_marginTop="3dp"
+			android:padding="8dp"
+			android:background="#FFFFFF"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/im_3"
+				android:layout_width="25dp"
+				android:layout_height="25dp"
+				android:src="@drawable/default_image"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/tv_3"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:padding="2dp"
+				android:text="Cooking Preparation"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/customer_service"
+			android:layout_width="match_parent"
+			android:layout_height="40dp"
+			android:layout_marginTop="3dp"
+			android:padding="8dp"
+			android:background="#FFFFFF"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/imageview12"
+				android:layout_width="25dp"
+				android:layout_height="25dp"
+				android:src="@drawable/cloud_53"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview11"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:padding="2dp"
+				android:text="Costumer Support"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/privacy_policy"
+			android:layout_width="match_parent"
+			android:layout_height="40dp"
+			android:layout_marginTop="3dp"
+			android:padding="8dp"
+			android:background="#FFFFFF"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/imageview13"
+				android:layout_width="25dp"
+				android:layout_height="25dp"
+				android:src="@drawable/cloud_41"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview12"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:padding="2dp"
+				android:text="Privacy Policy"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/rate_us_star"
+			android:layout_width="match_parent"
+			android:layout_height="40dp"
+			android:layout_marginTop="3dp"
+			android:padding="8dp"
+			android:background="#FFFFFF"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/imageview15"
+				android:layout_width="25dp"
+				android:layout_height="25dp"
+				android:src="@drawable/warning_7"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview14"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:padding="2dp"
+				android:text="Rate 5 Star"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/share_app"
+			android:layout_width="match_parent"
+			android:layout_height="40dp"
+			android:layout_marginTop="3dp"
+			android:padding="8dp"
+			android:background="#FFFFFF"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/imageview16"
+				android:layout_width="25dp"
+				android:layout_height="25dp"
+				android:src="@drawable/warning_3"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview15"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:padding="2dp"
+				android:text="Share App"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/about_us"
+			android:layout_width="match_parent"
+			android:layout_height="40dp"
+			android:padding="8dp"
+			android:background="#FFFFFF"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/imageview10"
+				android:layout_width="25dp"
+				android:layout_height="25dp"
+				android:src="@drawable/cloud_29"
+				android:scaleType="fitCenter" />
+			<TextView
+				android:id="@+id/textview9"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:padding="2dp"
+				android:text="About Us"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/ln_5"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:padding="8dp"
+			android:gravity="center_horizontal|bottom"
+			android:orientation="horizontal">
+			<TextView
+				android:id="@+id/tv_5"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="Made By Joniped Inc"
+				android:textSize="12sp"
+				android:textColor="#111110" />
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>
