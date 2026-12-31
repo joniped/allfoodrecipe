@@ -340,7 +340,7 @@
 					android:id="@+id/adview1"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
-					app:adSize="SMART_BANNER"
+					app:adSize="BANNER"
 					app:adUnitId="ca-app-pub-3940256099942544/9214589741" />
 			</LinearLayout>
 		</LinearLayout>
